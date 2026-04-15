@@ -1,0 +1,28 @@
+/* src/app.css */
+:root {
+  --brand-red: #412227;
+  --brand-red-hover: #5a2e35;
+  --brand-red-light: #f8f2f2;
+  --bubbly-radius: 30px;
+  --smooth-transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  padding-top: 80px; /* Space for sticky nav */
+  padding-bottom: 70px; /* Space for fixed footer */
+}
+
+/* Custom Scrollbar for a fancy look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-red);
+  border-radius: 10px;
+}
